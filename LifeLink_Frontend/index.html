@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#06111d" />
+  <title>LifeLink | Intelligent Organ Matching</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="LifeLink home">
+      <span class="brand-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 40S5 29 5 16.5C5 8 16 4 24 14c8-10 19-6 19 2.5C43 29 24 40 24 40Z"/><path d="M8 24h9l4-8 6 16 4-8h9"/></svg></span>
+      <span><b>LifeLink</b><small>ORGAN MATCHING NETWORK</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#overview" class="nav-link active">الرئيسية</a>
+      <a href="#workspace" class="nav-link">منصة المطابقة</a>
+      <a href="#how-it-works" class="nav-link">كيف يعمل</a>
+    </nav>
+    <button class="top-cta" data-open="donate">+ تسجيل متبرع</button>
+  </header>
+
+  <main>
+    <section class="hero container" id="overview">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> INTELLIGENT TRANSPLANT COORDINATION</div>
+        <h1>نربط الأمل<br>بـ <span>الحياة.</span></h1>
+        <p class="hero-lead">منصة ذكية لتنظيم بيانات المتبرعين والمرضى واستعراض حالات المطابقة وفق معايير النظام.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-open="search">ابدأ البحث <span>←</span></button>
+          <button class="btn btn-ghost" data-open="donate">سجّل كمتبرع</button>
+        </div>
+        <div class="hero-trust"><span class="shield">✦</span><span>منصة رقمية لتنسيق التبرع بالأعضاء</span><i></i><span>Arabic · RTL · Responsive</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="scan-ring"></div>
+        <div class="heart-core"><img src="anatomical-heart.png" alt="قلب بشري بتفاصيل تشريحية واقعية"></div>
+        <div class="float-chip chip-top"><span class="chip-icon">⌁</span><span><b>Smart Matching</b><small>Organ compatibility overview</small></span><strong class="live">LIVE</strong></div>
+        <div class="float-chip chip-bottom"><span class="mini-pulse">♥</span><span><b>LifeLink Network</b><small>Connecting people with hope</small></span></div>
+        <div class="visual-caption"><span class="caption-line"></span> HUMANITY · TECHNOLOGY · HOPE</div>
+      </div>
+    </section>
+
+    <section class="stats container reveal" aria-label="إحصائيات توضيحية">
+      <div class="stat-card"><span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><div><strong id="statDonors">08</strong><small>متبرعون مسجلون</small></div><span class="stat-note">REGISTERED</span></div>
+      <div class="stat-card"><span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></span><div><strong id="statOrgans">04</strong><small>أنواع أعضاء</small></div><span class="stat-note">SUPPORTED</span></div>
+      <div class="stat-card"><span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V7l9-4 9 4v14M9 21v-5h6v5M8 9h2m4 0h2M8 12h2m4 0h2"/></svg></span><div><strong>05</strong><small>مراكز طبية مشاركة</small></div><span class="stat-note">NETWORK</span></div>
+      <div class="stat-card"><span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-2-5.8L4 11l6-2.2L12 3Z"/><path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z"/></svg></span><div><strong>24/7</strong><small>واجهة متاحة للتجربة</small></div><span class="stat-note">ALWAYS ON</span></div>
+    </section>
+
+    <section class="workspace container" id="workspace">
+      <div class="section-heading reveal"><div><div class="eyebrow">LIFELINK WORKSPACE</div><h2>مركز تنسيق <span>عمليات المطابقة</span></h2><p>اختاري المهمة للبدء وإدارة عمليات البحث والتسجيل.</p></div><div class="system-status"><span class="pulse-dot"></span> النظام يعمل</div></div>
+      <div class="workspace-shell reveal">
+        <aside class="side-panel">
+          <div class="side-label">WORKSPACE MENU</div>
+          <button class="side-item selected" data-tab="search"><span class="side-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></span><span>البحث عن متبرع</span><b>01</b></button>
+          <button class="side-item" data-tab="donate"><span class="side-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span><span>تسجيل متبرع</span><b>02</b></button>
+          <div class="side-divider"></div>
+          <div class="side-label">NETWORK OVERVIEW</div>
+          <div class="network-mini"><div class="network-orb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></div><div><b>LifeLink Network</b><small>Secure workspace</small></div></div>
+          <div class="side-foot"><span class="pulse-dot"></span> حالة النظام: متصل</div>
+        </aside>
+
+        <div class="work-main">
+          <section class="panel-section active" id="searchPanel">
+            <div class="panel-title"><div><span class="step-label">MATCHING ENGINE / 01</span><h3>البحث عن متبرع مناسب</h3><p>أدخلي بيانات الحالة لعرض المتبرعين المطابقين مبدئيًا.</p></div><span class="panel-symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></span></div>
+            <form id="searchForm" class="form-grid">
+              <label class="field"><span>العضو المطلوب <em>*</em></span><select id="searchOrgan" required><option value="">اختاري العضو</option><option value="Kidney">Kidney — كلى</option><option value="Liver">Liver — كبد</option><option value="Heart">Heart — قلب</option><option value="Lung">Lung — رئة</option></select></label>
+              <label class="field"><span>فصيلة دم المريض <em>*</em></span><select id="searchBloodType" required><option value="">اختاري الفصيلة</option><option>A</option><option>B</option><option>AB</option><option>O</option></select></label>
+              <label class="field field-wide"><span>مستشفى المريض <em>*</em></span><select id="searchHospital" required><option value="">اختاري المستشفى</option><option value="1">Cairo General Hospital</option><option value="2">Delta Medical Center</option><option value="3">Alexandria University Hospital</option><option value="4">Nile Specialized Hospital</option><option value="5">Tanta Teaching Hospital</option></select></label>
+              <label class="field"><span>عمر المريض <small>(اختياري)</small></span><input type="number" id="searchAge" min="1" max="120" placeholder="مثال: 40"></label>
+              <label class="field"><span>وزن المريض بالكجم <small>(اختياري)</small></span><input type="number" id="searchWeight" min="1" max="300" step=".1" placeholder="مثال: 75"></label>
+              <label class="check-field"><input type="checkbox" id="searchDiabetes"><span class="custom-check"></span><span>المريض يعاني من السكري <small>(اختياري)</small></span></label>
+              <div class="form-actions field-wide"><button class="btn btn-primary" type="submit">تحليل نتائج المطابقة <span>←</span></button><span class="form-hint">* الحقول المطلوبة لإجراء البحث</span></div>
+            </form>
+            <div id="searchStatus" class="status-message" aria-live="polite"></div>
+            <div id="resultsContainer" class="results-area"></div>
+          </section>
+
+          <section class="panel-section" id="donatePanel">
+            <div class="panel-title"><div><span class="step-label">DONOR REGISTRATION / 02</span><h3>تسجيل متبرع جديد</h3><p>أضيفي سجل متبرع جديد إلى قائمة المتبرعين.</p></div><span class="panel-symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></div>
+            <div class="notice"><span>ⓘ</span> أدخلي بيانات المتبرع المطلوبة لاستكمال التسجيل.</div>
+            <form id="donateForm" class="form-grid">
+              <label class="field field-wide"><span>الاسم <em>*</em></span><input type="text" id="donorName" placeholder="مثال: Ahmed Hassan" required maxlength="70"></label>
+              <label class="field"><span>فصيلة الدم <em>*</em></span><select id="donorBloodType" required><option value="">اختاري الفصيلة</option><option>A</option><option>B</option><option>AB</option><option>O</option></select></label>
+              <label class="field"><span>العضو المتبرع به <em>*</em></span><select id="donorOrgan" required><option value="">اختاري العضو</option><option value="Kidney">Kidney — كلى</option><option value="Liver">Liver — كبد</option><option value="Heart">Heart — قلب</option><option value="Lung">Lung — رئة</option></select></label>
+              <label class="field field-wide"><span>المستشفى <em>*</em></span><select id="donorHospital" required><option value="">اختاري المستشفى</option><option value="1">Cairo General Hospital</option><option value="2">Delta Medical Center</option><option value="3">Alexandria University Hospital</option><option value="4">Nile Specialized Hospital</option><option value="5">Tanta Teaching Hospital</option></select></label>
+              <label class="field"><span>السن <em>*</em></span><input type="number" id="donorAge" min="18" max="100" placeholder="مثال: 30" required></label>
+              <label class="field"><span>الوزن بالكجم <em>*</em></span><input type="number" id="donorWeight" min="30" max="250" step=".1" placeholder="مثال: 70" required></label>
+              <div class="form-actions field-wide"><button class="btn btn-primary" type="submit">حفظ سجل المتبرع <span>←</span></button><span class="form-hint">يتم حفظ البيانات وإضافتها إلى قائمة المتبرعين</span></div>
+            </form>
+            <div id="donateStatus" class="status-message" aria-live="polite"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="how container" id="how-it-works">
+      <div class="eyebrow">A CLEARER WAY TO CONNECT</div><h2>من البيانات إلى <span>فرصة أمل</span></h2>
+      <div class="how-grid">
+        <article class="how-card"><span>01</span><div class="how-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h3>إدخال البيانات</h3><p>تسجيل بيانات المريض أو إضافة سجل متبرع جديد.</p></article>
+        <article class="how-card"><span>02</span><div class="how-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></div><h3>استعراض المطابقة</h3><p>مقارنة العضو وفصيلة الدم والمستشفى وفق منطق المشروع التوضيحي.</p></article>
+        <article class="how-card"><span>03</span><div class="how-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></div><h3>تنسيق أفضل</h3><p>عرض النتائج بوضوح لدعم فهم تدفق العمل داخل النظام.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></span><span><b>LifeLink</b><small>INTELLIGENT ORGAN MATCHING</small></span></a><span>Intelligent Organ Matching · Transplant Coordination</span><span>© 2026 LifeLink</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
