@@ -1,6 +1,6 @@
 # 🫀 Organ Transplant Matching and Logistics Optimizer
 
-![Python](https://img.shields.io/badge/Language-Python-blue.svg)
+![C#](https://img.shields.io/badge/Language-C%23-purple.svg)
 ![AI Search](https://img.shields.io/badge/Domain-AI%20Search%20%26%20Optimization-brightgreen.svg)
 ![Status](https://img.shields.io/badge/Status-In%20Development-orange.svg)
 
