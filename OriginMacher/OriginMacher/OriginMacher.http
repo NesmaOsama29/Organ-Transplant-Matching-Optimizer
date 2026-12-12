@@ -1,0 +1,6 @@
+@OriginMacher_HostAddress = http://localhost:5201
+
+GET {{OriginMacher_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
